@@ -116,8 +116,9 @@ with a concise summary:
   `start.bat` on a machine whose `.env` holds a live token. `start.bat`
   runs `pipeline.py` (a CRM read and a local queue write) when
   `state/sync.db` is missing.
-- **This PR is documentation only.** A documentation change does not include
-  matcher, safety-rule, CRM-client, schema, or schedule edits.
+- **Docs-only tasks must not change code or touch the CRM.** A task scoped
+  to documentation stays in the docs: no matcher, safety-rule, CRM-client,
+  schema, or schedule edits, and no pipeline run, approve, or undo confirm.
 
 Also:
 
