@@ -3,6 +3,10 @@
 Keeps the CRM's picture of **Bellhaven Senior Living** in line with Bellhaven's public website:
 which facilities exist, what they are called, and which parent account owns them.
 
+Coding agents start at [AGENTS.md](AGENTS.md). The high-level component map is
+[ARCHITECTURE.md](ARCHITECTURE.md). The diagram and file table below stay the
+operator view of the same system.
+
 ```
 website ──scrape──┐
                   ├──► matcher ──► proposals (SQLite queue) ──► review app ──approve──► CRM API
